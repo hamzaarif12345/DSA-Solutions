@@ -1,4 +1,3 @@
-
 public class Solution {
     int a;int b;
 
