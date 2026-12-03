@@ -73,6 +73,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 | ------- |
 | [0135-candy](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/0135-candy) |
 | [0164-maximum-gap](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/0164-maximum-gap) |
+| [0200-number-of-islands](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0859-design-circular-deque](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/0859-design-circular-deque) |
 | [0952-word-subsets](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/0952-word-subsets) |
@@ -281,6 +282,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0872-leaf-similar-trees](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/0872-leaf-similar-trees) |
 | [1116-maximum-level-sum-of-a-binary-tree](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/1116-maximum-level-sum-of-a-binary-tree) |
@@ -290,6 +292,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0994-rotting-oranges](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/0994-rotting-oranges) |
 | [1116-maximum-level-sum-of-a-binary-tree](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/1116-maximum-level-sum-of-a-binary-tree) |
@@ -334,6 +337,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/0994-rotting-oranges) |
 | [1253-sort-the-matrix-diagonally](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/1253-sort-the-matrix-diagonally) |
 | [2428-equal-row-and-column-pairs](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2428-equal-row-and-column-pairs) |
@@ -375,4 +379,8 @@ In this repository various questions of Data Structures and Algorithms has been 
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3713-longest-balanced-substring-i](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3713-longest-balanced-substring-i) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
