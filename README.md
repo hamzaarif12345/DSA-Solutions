@@ -60,6 +60,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 | [3396-valid-word](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3396-valid-word) |
 | [3447-clear-digits](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3447-clear-digits) |
 | [3451-string-compression-iii](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3451-string-compression-iii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3713-longest-balanced-substring-i](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3713-longest-balanced-substring-i) |
 ## Counting
 |  |
@@ -166,6 +167,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 | [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [3447-clear-digits](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3447-clear-digits) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
 |  |
 | ------- |
@@ -250,6 +252,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 | [3332-minimum-operations-to-exceed-threshold-value-ii](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3332-minimum-operations-to-exceed-threshold-value-ii) |
 | [3447-clear-digits](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3447-clear-digits) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3555-final-array-state-after-k-multiplication-operations-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3600-find-the-k-th-character-in-string-game-i) |
 ## String Matching
 |  |
