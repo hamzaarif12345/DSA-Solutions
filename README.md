@@ -18,6 +18,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 | [1464-reduce-array-size-to-the-half](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/1464-reduce-array-size-to-the-half) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1995-finding-pairs-with-a-certain-sum](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/1995-finding-pairs-with-a-certain-sum) |
+| [2295-replace-elements-in-an-array](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2336-smallest-number-in-infinite-set](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/2336-smallest-number-in-infinite-set) |
 | [2428-equal-row-and-column-pairs](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2428-equal-row-and-column-pairs) |
 | [2429-design-a-food-rating-system](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2429-design-a-food-rating-system) |
@@ -101,6 +102,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2232-adding-spaces-to-a-string](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2232-adding-spaces-to-a-string) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2292-counting-words-with-a-given-prefix) |
+| [2295-replace-elements-in-an-array](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2428-equal-row-and-column-pairs](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2428-equal-row-and-column-pairs) |
 | [2429-design-a-food-rating-system](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2429-design-a-food-rating-system) |
 | [2473-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2473-max-sum-of-a-pair-with-equal-sum-of-digits) |
@@ -248,6 +250,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2048-build-array-from-permutation](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2048-build-array-from-permutation) |
 | [2232-adding-spaces-to-a-string](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2232-adding-spaces-to-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2428-equal-row-and-column-pairs](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2428-equal-row-and-column-pairs) |
 | [2551-apply-operations-to-an-array](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2551-apply-operations-to-an-array) |
 | [2692-take-gifts-from-the-richest-pile](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2692-take-gifts-from-the-richest-pile) |
