@@ -125,6 +125,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3522-find-the-power-of-k-size-subarrays-i](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3522-find-the-power-of-k-size-subarrays-i) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3555-final-array-state-after-k-multiplication-operations-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Trie
 |  |
@@ -184,6 +185,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2473-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2473-max-sum-of-a-pair-with-equal-sum-of-digits) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2581-divide-players-into-teams-of-equal-skill) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -205,6 +207,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2616-maximal-score-after-applying-k-operations](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/2616-maximal-score-after-applying-k-operations) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -235,6 +238,7 @@ In this repository various questions of Data Structures and Algorithms has been 
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3555-final-array-state-after-k-multiplication-operations-i) |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/hamzaarif12345/Data-Structures-and-Algorithms/tree/master/3600-find-the-k-th-character-in-string-game-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/hamzaarif12345/DSA-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Recursion
 |  |
